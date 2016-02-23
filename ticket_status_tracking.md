@@ -6,7 +6,20 @@ Name Lambda function: **hrTicketStatusTracking**, can be found at:
 
 ### Amazon DynamoDB Datebase
 
-Name table relative:
 
-* **hrTicketStatusTracking** ([https://eu-west-1.console.aws.amazon.com/dynamodb/](https://eu-west-1.console.aws.amazon.com/dynamodb/home?region=eu-west-1#tables:selected=hrTicketStatusTracking)),
-* **hrTimelineHistory** ([https://eu-west-1.console.aws.amazon.com/dynamodb/](https://eu-west-1.console.aws.amazon.com/dynamodb/home?region=eu-west-1#tables:selected=hrTimelineHistory)).
+Related tables:
+
+* **hrTicketStatusTracking** ([https://eu-west-1.console.aws.amazon.com/dynamodb/](https://eu-west-1.console.aws.amazon.com/dynamodb/home?region=eu-west-1#tables:selected=hrTicketStatusTracking))
+ * **Ticket**
+ * User
+ * Full_Name
+ * Current_Ticket_Status
+ * Timestamp
+ * Number_Peer_Review
+ * Number Code_Review
+* **hrTimelineHistory** ([https://eu-west-1.console.aws.amazon.com/dynamodb/](https://eu-west-1.console.aws.amazon.com/dynamodb/home?region=eu-west-1#tables:selected=hrTimelineHistory))
+ * User
+ * Timestamp
+ * Ticket
+ * Ticket_Title
+ * Current_Ticket_Status.
