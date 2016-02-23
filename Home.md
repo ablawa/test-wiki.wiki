@@ -1,1 +1,1 @@
-Welcome to the test-wiki wiki!
+This is awesome wiki for HR Dashboard project!
