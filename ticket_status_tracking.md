@@ -1,4 +1,6 @@
-Procesor odpowiedzialny za historie ticketa oraz zliczający liczbę przejść przez 'Peer-Check' oraz 'Code-Check'.
+The processor responsible for tracking the ticket.
+Overwrites the status of the ticket to the person who pushed ticket from 'In progress' to 'Peer Review'. Saves the data only for the domain 'gforces.pl. Adds up the number of passes through the ticket 'Peer-check' and 'Code-Check'.
+
 ### AWS Lambda
 Name Lambda function: **hrTicketStatusTracking**, can be found at:
 
